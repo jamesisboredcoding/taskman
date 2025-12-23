@@ -33,6 +33,7 @@ function createtask(task, dft) {
     })
 
     tasklist.appendChild(newTask)
+    tasks[task] = false
     localStorage.setItem("saved", JSON.stringify(tasks))
 }
 
